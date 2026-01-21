@@ -1,0 +1,17 @@
+server:
+  port: 7200
+
+spring:
+  application:
+    name: config-service
+  profiles:
+    active: native
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:7201/eureka
+    fetch-registry: true
+    register-with-eureka: true
+  instance:
+    prefer-ip-address: true
